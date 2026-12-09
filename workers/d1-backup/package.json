@@ -3,10 +3,10 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "cf": "1.0.0-rc.6"
+    "cf": "1.0.0"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^2.0.0-rc.6",
+    "@cloudflare/vite-plugin": "^2.0.1",
     "vite": "^8.3.4"
   }
 }
