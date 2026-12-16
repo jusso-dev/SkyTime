@@ -60,7 +60,8 @@
     "vite": "^8.3.0"
   },
   "overrides": {
-    "postcss": "^8.5.14"
+    "postcss": "^8.5.14",
+    "fflate": "^0.7.5"
   },
   "license": "MIT",
   "type": "module"
